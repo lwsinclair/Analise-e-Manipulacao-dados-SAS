@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_totalizacao_anual_produtos",
+  "source_file": "Totaliza\u00e7\u00e3oAnualProdutos.sas",
+  "source_blob_sha": "",
+  "source_commit": "863d508cf5d984f13fac6f80ec0519ac30dff565",
+  "tier": "real_data",
+  "notes": "Annual totals of quantity and sales value by product; cgdexcel LIBNAME replaced with inline datalines mock data"
+}

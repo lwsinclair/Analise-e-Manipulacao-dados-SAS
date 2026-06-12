@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_totalizacao_anual_depto",
+  "source_file": "Totaliza\u00e7\u00e3oAnualDepto.sas",
+  "source_blob_sha": "",
+  "source_commit": "863d508cf5d984f13fac6f80ec0519ac30dff565",
+  "tier": "real_data",
+  "notes": "Annual totals by department (quantity and value); cgdexcel LIBNAME replaced with inline datalines mock data"
+}

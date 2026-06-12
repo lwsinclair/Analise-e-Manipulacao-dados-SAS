@@ -1,0 +1,19 @@
+                                     Totalizacao Anual Qtde e Valor Total por Depto                                     
+
+
+  Obs       DEPARTAMENTO  QTDETOTALVENDIDA  VALORTOTALDEVENDAS
+-----  -----------------  ----------------  ------------------
+ano=2020
+
+  Obs       DEPARTAMENTO  QTDETOTALVENDIDA  VALORTOTALDEVENDAS  
+    1  Vestuario                        83            1,571.50
+    2  Calcados e Acess.               168            2,073.70
+    3  Promocional                     180              450.00
+
+ano=2021
+
+  Obs       DEPARTAMENTO  QTDETOTALVENDIDA  VALORTOTALDEVENDAS  
+    1  Vestuario                         7              175.00
+    2  Calcados e Acess.                 9              899.10
+    3  Promocional                     120              300.00
+

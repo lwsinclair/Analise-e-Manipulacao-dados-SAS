@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_produto_mais_vendido",
+  "source_file": "ProdutomaisVendido.sas",
+  "source_blob_sha": "",
+  "source_commit": "863d508cf5d984f13fac6f80ec0519ac30dff565",
+  "tier": "real_data",
+  "notes": "Finds the best-selling product by total quantity; cgdexcel LIBNAME replaced with inline datalines mock data"
+}

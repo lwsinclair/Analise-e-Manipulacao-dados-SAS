@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_analise_periodo",
+  "source_file": "AnalisePeriodo.sas",
+  "source_blob_sha": "",
+  "source_commit": "863d508cf5d984f13fac6f80ec0519ac30dff565",
+  "tier": "real_data",
+  "notes": "Finds the month/year with highest sales volume; cgdexcel.vendas replaced with inline datalines mock data"
+}

@@ -1,0 +1,34 @@
+options obs=100;
+
+/* Mock data substituting the external cgdexcel.vendas Excel source */
+data work.cgdvendas;
+  infile datalines delimiter=',';
+  input DataVenda :date9. QtdeVendida;
+  format DataVenda date9.;
+  datalines;
+01JAN2020,10
+15JAN2020,5
+03FEB2020,20
+14FEB2020,15
+08MAR2020,3
+19MAR2020,6
+10APR2020,12
+22APR2020,8
+05MAY2020,25
+30MAY2020,4
+15JUN2020,18
+22JUN2020,9
+07JUL2020,14
+20JUL2020,7
+11AUG2020,22
+25AUG2020,11
+09SEP2020,16
+23SEP2020,13
+05OCT2020,30
+20OCT2020,19
+10NOV2020,8
+25NOV2020,21
+01DEC2020,15,
+20DEC2020,12
+;
+run;

@@ -1,0 +1,9 @@
+                                  Mes e Ano em que Obtivemos o maior numero de Vendas                                   
+
+
+  Obs  DATAREFERENCIA  TOTALVENDAS
+-----  --------------  -----------
+    1           OCT20           49
+
+... 11 more observations (showing 1 of 12)
+

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-12T10:45:00Z",
+  "_captured_run_id": "r_019ebb6cc67379f3a44e274f63553fa1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.cgdvendas (17 rows, 2 columns).",
+    "NOTE: Wrote work.cgdprodutos (4 rows, 2 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,18 @@
+                                    Totalizacao Anual Qtde e Valor Total por Produto                                    
+
+
+  Obs          PRODUTO  QTDETOTALVENDIDA  VALORTOTALDEVENDAS
+-----  ---------------  ----------------  ------------------
+ano=2020
+
+  Obs          PRODUTO  QTDETOTALVENDIDA  VALORTOTALDEVENDAS  
+    1  Camiseta Basica                35              875.00
+    2  Bermuda Jeans                  78            1,209.00
+    3  Tenis Esportivo                13            1,298.70
+
+ano=2021
+
+  Obs          PRODUTO  QTDETOTALVENDIDA  VALORTOTALDEVENDAS  
+    1  Camiseta Basica                 7              175.00
+    2  Tenis Esportivo                 9              899.10
+
